@@ -1,5 +1,5 @@
 import { useState } from "react";
-import Card from "./card";
+import Card from "./Home";
 import amithpatil from "../assets/amithpatil.png";
 import rahulsharma from "../assets/rahulsharma.jpg";
 import priyaverma from "../assets/priyavarma.png";
